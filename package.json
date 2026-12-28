@@ -1,0 +1,15 @@
+{
+  "name": "season-skills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "seasonHL 的原创 Agent Skill 库：技能源码、校验、打包与发布",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs",
+    "pack": "node scripts/pack.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

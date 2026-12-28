@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.zip
+*.sha256
+*.log
+.DS_Store
+__MACOSX/
+.env
+.env.*

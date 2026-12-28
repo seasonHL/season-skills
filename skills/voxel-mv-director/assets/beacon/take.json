@@ -1,0 +1,49 @@
+{
+  "story": "海鸥掠过海面，灯塔在它身后亮起。",
+  "frames": 120,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "seed": 187,
+  "shutter": 1,
+  "landscape": "custom",
+  "cast": {
+    "coat": "#ffac14",
+    "hair": "#6d3032",
+    "scarf": "#e0272d",
+    "fur": "#ff640e",
+    "skin": "#ffbf97",
+    "bag": false,
+    "hat": false,
+    "traveler": false,
+    "animal": false,
+    "butterfly": false,
+    "petals": false,
+    "sparks": false
+  },
+  "shots": [
+    {
+      "at": 0,
+      "action": "idle",
+      "path": [-4, 4],
+      "note": "低空跟随白色海鸥，抬升让出整座灯塔。",
+      "camera": [
+        [0, 1.5, 1.73, 4, 0, 1.7, 0, 35],
+        [1, -1.6, 3.7, 10, -3, 2.31, -1, 37]
+      ]
+    }
+  ],
+  "motion": [
+    [0, 0],
+    [120, 4]
+  ],
+  "music": null,
+  "hits": [13, 42, 79, 103],
+  "titles": [
+    { "at": 65, "end": 119, "text": "归航", "x": 0.19, "y": 0.22, "size": 0.16 }
+  ],
+  "climate": [
+    { "at": 0, "night": 0.12, "rain": 0, "snow": 0, "wind": 0.3 },
+    { "at": 110, "night": 0.92, "rain": 0.21, "snow": 0, "wind": 0.45 }
+  ]
+}
