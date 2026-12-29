@@ -1,0 +1,8 @@
+{
+  "project":{"brief":"网页演示，给出筛选前后的数量变化"},
+  "context":{"stage":3},
+  "shots":[
+    {"id":"s01","start":0,"end":2.3,"focus":"输入框","action":"网页演示，输入书名关键词","motion":"从列表轻推至输入框","result":"等候读完关键词","transition":"沿输入框向右移至按钮"},
+    {"id":"s02","start":2.3,"end":6,"focus":"筛选按钮","action":"点击界面按钮后等列表更新","motion":"按下时固定机位，结果出现后跟随数量","result":"保留筛选后的一个条目两秒","transition":"回到列表全景"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "width": 720, "fps": 30,
+  "cuts": [
+    {"src": "take.mp4", "start": 0.2, "frames": 42, "focus": 0.43},
+    {"src": "take.mp4", "start": 2.0, "frames": 60, "focus": 0.60}
+  ],
+  "captions": [
+    {"frame": 3, "end": 39, "text": "先选取景范围", "accent": "取景"},
+    {"frame": 44, "end": 98, "text": "再对齐字幕", "accent": "字幕"}
+  ],
+  "clicks": [3, 44]
+}

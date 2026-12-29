@@ -1,0 +1,7 @@
+{
+  "duration":6, "output":"narration.m4a", "workDir":"voice",
+  "segments":[
+    {"start":0.2,"audio":"line-1.wav","text":"输入书名里的两个字。"},
+    {"start":3.2,"audio":"line-2.wav","text":"点一下，只剩一本了。"}
+  ]
+}

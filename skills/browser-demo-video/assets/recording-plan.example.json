@@ -1,0 +1,15 @@
+{
+  "initial": {"url":"demo.html","waitMs":250},
+  "viewport":{"width":1280,"height":720}, "fps":30,
+  "output":"demo-silent.mp4",
+  "scenes":[
+    {"time":0,"until":2.3,"actions":[
+      {"type":"type","selector":"input","value":"海岸","delay":135}
+    ]},
+    {"time":2.3,"until":6,"actions":[
+      {"type":"click","selector":"button","pause":150},
+      {"type":"waitFor","text":"1 本","exact":true,"timeout":5000},
+      {"type":"move","selector":"output","dx":-62,"dy":14}
+    ]}
+  ]
+}

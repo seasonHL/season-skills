@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh">
+<meta charset="utf-8">
+<style>
+body {margin:0; background:transparent}
+#cue {position:fixed; bottom:11%; left:6%; width:88%; color:white;
+ font:800 6vw/1.28 system-ui,sans-serif; text-align:center; white-space:pre-wrap;
+ overflow-wrap:anywhere; -webkit-text-stroke:0.64vw #102348; paint-order:stroke fill;
+ text-shadow:0 .32vw .7vw #091832a0; transform-origin:50% 75%}
+strong {color:#ffdc56}
+</style>
+<div id="cue"></div>
+<script>
+window.setFrame = async ({cue, frame, fps}) => {
+  const box = document.querySelector('#cue');
+  box.replaceChildren();
+  const start = cue.accent ? cue.text.indexOf(cue.accent) : -1;
+  if (start < 0) box.textContent = cue.text;
+  else {
+    const word = document.createElement('strong');
+    word.textContent = cue.accent;
+    box.append(cue.text.slice(0,start), word, cue.text.slice(start + cue.accent.length));
+  }
+  await document.fonts.ready;
+  const t = Math.min(1,(frame - cue.frame)/(fps * .18));
+  box.style.transform = 'scale(' + (1 - .08 * Math.cos(t*Math.PI*1.5) * (1-t)**2) + ')';
+  if (box.getBoundingClientRect().top < innerHeight*.62) throw Error('Split this long caption');
+};
+</script>
+</html>

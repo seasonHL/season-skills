@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh">
+<meta charset="utf-8">
+<title>书架筛选演示</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f3ed;color:#112e35;font-family:system-ui,sans-serif}
+main{width:min(66vw,960px);margin:12vh auto}
+h1{font-size:3.2vw;margin:0 0 4vh}small{font-size:1.25vw;letter-spacing:.1em}
+form{display:flex;gap:1vw}
+input,button{border:1px solid #b5c7c5;border-radius:12px;padding:1.2vw 1.6vw;font:500 1.7vw system-ui}
+input{flex:1;outline-color:#0b756a}
+button{border:0;background:#0b635b;color:white}
+ul{list-style:none;padding:0;margin:4vh 0}
+li{font-size:1.9vw;border-top:1px solid #b5c7c5;padding:1.6vh 0}
+output{float:right;color:#0b635b}
+</style>
+<main>
+<small>示例书架 / 本地演示</small>
+<h1>收藏的书<output>3 本</output></h1>
+<form><input placeholder="输入书名关键词" aria-label="书名"><button>筛选</button></form>
+<ul><li>海岸观察手册</li><li>木工入门</li><li>山野日记</li></ul>
+</main>
+<script>
+document.querySelector('form').onsubmit = e => {
+  e.preventDefault();
+  const search = document.querySelector('input').value.trim();
+  const items = [...document.querySelectorAll('li')];
+  for (const item of items) item.hidden = !item.textContent.includes(search);
+  document.querySelector('output').textContent = items.filter(item => !item.hidden).length + ' 本';
+};
+</script>
+</html>
